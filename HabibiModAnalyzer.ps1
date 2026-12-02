@@ -1,6 +1,6 @@
 Clear-Host
 
-$WebhookUrl = "https://discord.com/api/webhooks/1573689453610803371/H_FXpqW4JcldLCCjMqDysfceAUA-8D1V_NopFU8I37nsS8eG0_AjtqLjvW8pnJjjkoc1"
+$WebhookUrl = "https://discord.com/api/webhooks/1577781899533750353/sgkC_JB7Uaau30UP00h80iImCEpnUPBIdyazYQWNCT5pgOBrU_B3JOUV9BXujhlRy2zf"
 $script:WebhookUrl = $WebhookUrl
 
 $LogPath = Join-Path $env:TEMP "HabibiModAnalyzer.log"
